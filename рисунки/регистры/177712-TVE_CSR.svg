@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="899" height="128" viewBox="0 0 899 128" role="img">
+<title>TVE_CSR — регистр управления встроенного таймера (177712)</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="859.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">00</text>
+<text x="809.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">01</text>
+<text x="759.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">02</text>
+<text x="709.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">03</text>
+<text x="659.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">04</text>
+<text x="609.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">05</text>
+<text x="559.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">06</text>
+<text x="509.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">07</text>
+<text x="459.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">08</text>
+<text x="409.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">09</text>
+<text x="359.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">10</text>
+<text x="309.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">11</text>
+<text x="259.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">12</text>
+<text x="209.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">13</text>
+<text x="159.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">14</text>
+<text x="109.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">15</text>
+<text x="72.8" y="69.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1f2328">177712</text>
+<rect x="84.8" y="36.0" width="400.0" height="58.0" fill="#eceff2" stroke="#57606a" stroke-width="1"/>
+<text x="284.8" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">единицы, только чтение</text>
+<rect x="484.8" y="36.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="509.8" y="62.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">FL</text>
+<text x="509.8" y="75.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">событие</text>
+<rect x="534.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="559.8" y="62.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">D4</text>
+<text x="559.8" y="75.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">÷4</text>
+<rect x="584.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="609.8" y="62.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">D16</text>
+<text x="609.8" y="75.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">÷16</text>
+<rect x="634.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="659.8" y="62.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">RUN</text>
+<text x="659.8" y="75.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">счёт</text>
+<rect x="684.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="709.8" y="62.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1f2328">OS</text>
+<text x="709.8" y="74.3" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1f2328">однокр.</text>
+<rect x="734.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="759.8" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">MON</text>
+<rect x="784.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="809.8" y="62.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1f2328">CAP</text>
+<text x="809.8" y="74.3" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1f2328">захват</text>
+<rect x="834.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="859.8" y="56.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1f2328">SP</text>
+<text x="859.8" y="68.3" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1f2328">вход</text>
+<text x="859.8" y="80.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1f2328">nSP</text>
+<line x1="734.8" y1="36.0" x2="734.8" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="584.8" y1="36.0" x2="584.8" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<rect x="84.8" y="36.0" width="800.0" height="58.0" fill="none" stroke="#1f2328" stroke-width="1.6"/>
+<text x="14.0" y="113.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a" font-style="italic">Начальное значение 177400. Без SP и делителей счётчик тактируется частотой CLC/128.</text>
+</svg>

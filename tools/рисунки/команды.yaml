@@ -1,0 +1,39 @@
+# Форматы команд К1801ВМ1 (PDP-11).
+- id: команды/форматы
+  type: register
+  title: Форматы команд К1801ВМ1
+  rows:
+  - name: Двухадресная
+    fields:
+    - {bits: 15, kind: ctl, text: "B"}
+    - {bits: 14-12, kind: ctl, text: "код операции"}
+    - {bits: 11-9, kind: data, text: "способ"}
+    - {bits: 8-6, kind: data, text: "регистр"}
+    - {bits: 5-3, kind: io, text: "способ"}
+    - {bits: 2-0, kind: io, text: "регистр"}
+  - name: Одноадресная
+    fields:
+    - {bits: 15, kind: ctl, text: "B"}
+    - {bits: 14-6, kind: ctl, text: "код операции"}
+    - {bits: 5-3, kind: io, text: "способ"}
+    - {bits: 2-0, kind: io, text: "регистр"}
+  - name: "JSR, XOR"
+    fields:
+    - {bits: 15-9, kind: ctl, text: "код операции"}
+    - {bits: 8-6, kind: data, text: "регистр R"}
+    - {bits: 5-3, kind: io, text: "способ"}
+    - {bits: 2-0, kind: io, text: "регистр"}
+  - name: Ветвление
+    fields:
+    - {bits: 15-8, kind: ctl, text: "код операции"}
+    - {bits: 7-0, kind: rom, text: "смещение в словах, 8 разрядов со знаком"}
+  - name: SOB
+    fields:
+    - {bits: 15-9, kind: ctl, text: "077"}
+    - {bits: 8-6, kind: data, text: "регистр R"}
+    - {bits: 5-0, kind: rom, text: "смещение назад, 0…63 слова"}
+  - name: "EMT, TRAP"
+    fields:
+    - {bits: 15-8, kind: ctl, text: "104000 / 104400"}
+    - {bits: 7-0, kind: rom, text: "номер, 0…377"}
+  note: "Голубые поля — источник SS или регистр R, сиреневые — приёмник DD, оранжевые — смещение или номер. B = 1 — байтовая команда."

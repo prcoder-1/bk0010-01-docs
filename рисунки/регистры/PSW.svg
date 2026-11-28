@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="875" height="128" viewBox="0 0 875 128" role="img">
+<title>Слово состояния процессора К1801ВМ1</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="836.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">00</text>
+<text x="786.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">01</text>
+<text x="736.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">02</text>
+<text x="686.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">03</text>
+<text x="636.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">04</text>
+<text x="586.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">05</text>
+<text x="536.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">06</text>
+<text x="486.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">07</text>
+<text x="436.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">08</text>
+<text x="386.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">09</text>
+<text x="336.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">10</text>
+<text x="286.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">11</text>
+<text x="236.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">12</text>
+<text x="186.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">13</text>
+<text x="136.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">14</text>
+<text x="86.4" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">15</text>
+<text x="49.4" y="69.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1f2328">PSW</text>
+<rect x="261.4" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="286.4" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">PSW11</text>
+<rect x="311.4" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="336.4" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">PSW10</text>
+<rect x="361.4" y="36.0" width="50.0" height="58.0" fill="#eceff2" stroke="#57606a" stroke-width="1"/>
+<text x="386.4" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">PA1</text>
+<rect x="411.4" y="36.0" width="50.0" height="58.0" fill="#eceff2" stroke="#57606a" stroke-width="1"/>
+<text x="436.4" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">PA0</text>
+<rect x="461.4" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="486.4" y="62.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">I</text>
+<text x="486.4" y="75.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">маска</text>
+<rect x="611.4" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="636.4" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">T</text>
+<rect x="661.4" y="36.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="686.4" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">N</text>
+<rect x="711.4" y="36.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="736.4" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">Z</text>
+<rect x="761.4" y="36.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="786.4" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">V</text>
+<rect x="811.4" y="36.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="836.4" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">C</text>
+<rect x="561.4" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="586.4" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="511.4" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="536.4" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="211.4" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="236.4" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="161.4" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="186.4" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="111.4" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="136.4" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="61.4" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="86.4" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<line x1="711.4" y1="36.0" x2="711.4" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="561.4" y1="36.0" x2="561.4" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="411.4" y1="36.0" x2="411.4" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="261.4" y1="36.0" x2="261.4" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="111.4" y1="36.0" x2="111.4" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<rect x="61.4" y="36.0" width="800.0" height="58.0" fill="none" stroke="#1f2328" stroke-width="1.6"/>
+<text x="14.0" y="113.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a" font-style="italic">Монитор БК пользуется младшим байтом. PA1, PA0 — номер процессора, только чтение; MTPS не меняет старший байт и T.</text>
+</svg>

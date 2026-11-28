@@ -18,3 +18,52 @@
     - {bits: 5, kind: data, text: "МГ /\nТЛГ\nготов", size: 9.5}
     - {bits: 4, kind: data, text: "ТЛГ\nвыход"}
   note: "Чтение и запись — два разных регистра по одному адресу. Исходное состояние при записи: 07 = 1, 04 = 1."
+
+- id: регистры/PSW
+  type: register
+  title: Слово состояния процессора К1801ВМ1
+  rows:
+  - name: PSW
+    fields:
+    - {bits: 11, kind: ctl, text: "PSW11"}
+    - {bits: 10, kind: ctl, text: "PSW10"}
+    - {bits: 9, kind: const, text: "PA1"}
+    - {bits: 8, kind: const, text: "PA0"}
+    - {bits: 7, kind: ctl, text: "I\nмаска"}
+    - {bits: 4, kind: ctl, text: "T"}
+    - {bits: 3, kind: flag, text: "N"}
+    - {bits: 2, kind: flag, text: "Z"}
+    - {bits: 1, kind: flag, text: "V"}
+    - {bits: 0, kind: flag, text: "C"}
+  note: "Монитор БК пользуется младшим байтом. PA1, PA0 — номер процессора, только чтение; MTPS не меняет старший байт и T."
+
+- id: регистры/177700-CPU_MODE
+  type: register
+  title: CPU_MODE — регистр управления режимом (177700)
+  rows:
+  - name: "177700"
+    fields:
+    - {bits: 15-5, kind: const, text: "единицы, только чтение"}
+    - {bits: 4, kind: const, text: "PA1"}
+    - {bits: 3, kind: const, text: "PA0"}
+    - {bits: 2, kind: ctl, text: "WT"}
+    - {bits: 1, kind: ctl, text: "ST"}
+    - {bits: 0, kind: ctl, text: "HLT"}
+  note: "WT, ST, HLT — пуск подчинённых процессоров в многопроцессорной системе. Начальное значение 177740."
+
+- id: регистры/177712-TVE_CSR
+  type: register
+  title: TVE_CSR — регистр управления встроенного таймера (177712)
+  rows:
+  - name: "177712"
+    fields:
+    - {bits: 15-8, kind: const, text: "единицы, только чтение"}
+    - {bits: 7, kind: flag, text: "FL\nсобытие"}
+    - {bits: 6, kind: ctl, text: "D4\n÷4"}
+    - {bits: 5, kind: ctl, text: "D16\n÷16"}
+    - {bits: 4, kind: ctl, text: "RUN\nсчёт"}
+    - {bits: 3, kind: ctl, text: "OS\nоднокр.", size: 9.5}
+    - {bits: 2, kind: ctl, text: "MON"}
+    - {bits: 1, kind: ctl, text: "CAP\nзахват", size: 9.5}
+    - {bits: 0, kind: ctl, text: "SP\nвход\nnSP", size: 9.5}
+  note: "Начальное значение 177400. Без SP и делителей счётчик тактируется частотой CLC/128."

@@ -158,7 +158,7 @@ def memmap(fig):
     unit = fig.get('px_per_k', 6.0)
     minh = fig.get('min_height', 24)
     colw = fig.get('col_width', 250)
-    sizew = 54
+    sizew = 54 if fig.get('sizes', True) else 0
     # общие границы всех колонок — чтобы одинаковые адреса стояли на одной высоте
     bounds = {top_addr}
     for c in cols:

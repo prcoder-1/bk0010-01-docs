@@ -83,3 +83,86 @@
     - {from: 160000, kind: rom, text: "ПЗУ КНГМД, МСТД\nили сменного блока", size: 11, size_label: "7,875 К"}
     - {from: 177600, kind: io, text: "Регистры", size: 10.5, size_label: "0,125 К"}
   note: "Страницы 5 и 6 — буферы экрана 0 и 1. Окна переключаются через 177716 (§15.3, §16.3)."
+
+- id: память/режимы-СМК
+  type: memmap
+  title: Восемь режимов СМК — что подключается в 100000…177777
+  px_per_k: 9
+  min_height: 26
+  col_width: 74
+  sizes: false
+  columns:
+  - name: SYS 160
+    blocks:
+    - {from: 100000, kind: unused, text: "—"}
+    - {from: 120000, kind: ram, text: "6"}
+    - {from: 130000, kind: ram, text: "7"}
+    - {from: 140000, kind: ram, text: "0"}
+    - {from: 150000, kind: ram, text: "1"}
+    - {from: 160000, kind: rom, text: "ПЗУ"}
+  - name: Std10 60
+    blocks:
+    - {from: 100000, kind: unused, text: "—"}
+    - {from: 120000, kind: ram, text: "2"}
+    - {from: 130000, kind: ram, text: "3"}
+    - {from: 140000, kind: ram, text: "4"}
+    - {from: 150000, kind: ram, text: "5"}
+    - {from: 160000, kind: rom, text: "ПЗУ"}
+    - {from: 170000, kind: ram, text: "7"}
+    - {from: 177000, kind: unused, text: "—", size: 9}
+  - name: ОЗУ10 120
+    blocks:
+    - {from: 100000, kind: ram, text: "0"}
+    - {from: 110000, kind: ram, text: "1"}
+    - {from: 120000, kind: ram, text: "2"}
+    - {from: 130000, kind: ram, text: "3"}
+    - {from: 140000, kind: ram, text: "4"}
+    - {from: 150000, kind: ram, text: "5"}
+    - {from: 160000, kind: ram, text: "6"}
+    - {from: 170000, kind: ram, text: "7"}
+    - {from: 177000, kind: ram, text: "7W / —", size: 9}
+  - name: All 20
+    blocks:
+    - {from: 100000, kind: ram, text: "4"}
+    - {from: 110000, kind: ram, text: "5"}
+    - {from: 120000, kind: ram, text: "6"}
+    - {from: 130000, kind: ram, text: "7"}
+    - {from: 140000, kind: ram, text: "0"}
+    - {from: 150000, kind: ram, text: "1"}
+    - {from: 160000, kind: ram, text: "2"}
+    - {from: 170000, kind: ram, text: "3"}
+    - {from: 177000, kind: ram, text: "3R", size: 9}
+  - name: Std11 140
+    blocks:
+    - {from: 100000, kind: unused, text: "—"}
+    - {from: 160000, kind: rom, text: "ПЗУ"}
+    - {from: 170000, kind: ram, text: "7"}
+    - {from: 177000, kind: unused, text: "—", size: 9}
+  - name: ОЗУ11 40
+    blocks:
+    - {from: 100000, kind: unused, text: "—"}
+    - {from: 140000, kind: ram, text: "4"}
+    - {from: 150000, kind: ram, text: "5"}
+    - {from: 160000, kind: ram, text: "6"}
+    - {from: 170000, kind: ram, text: "7"}
+    - {from: 177000, kind: unused, text: "—", size: 9}
+  - name: Hlt10 100
+    blocks:
+    - {from: 100000, kind: ram, text: "0R"}
+    - {from: 110000, kind: ram, text: "1"}
+    - {from: 120000, kind: ram, text: "2"}
+    - {from: 130000, kind: ram, text: "3"}
+    - {from: 140000, kind: ram, text: "4"}
+    - {from: 150000, kind: ram, text: "5"}
+    - {from: 160000, kind: ram, text: "6R / 6"}
+    - {from: 170000, kind: ram, text: "7"}
+    - {from: 177000, kind: ram, text: "7W", size: 9}
+  - name: Hlt11 20000
+    blocks:
+    - {from: 100000, kind: unused, text: "—"}
+    - {from: 140000, kind: ram, text: "4"}
+    - {from: 150000, kind: ram, text: "5"}
+    - {from: 160000, kind: ram, text: "6"}
+    - {from: 170000, kind: ram, text: "7"}
+    - {from: 177000, kind: ram, text: "7W", size: 9}
+  note: "Цифра — сегмент страницы ДОЗУ; R — только чтение, W — только запись, «x / y» — старые / новые версии; — — контроллер ничего не подключает. Число в заголовке — код режима."

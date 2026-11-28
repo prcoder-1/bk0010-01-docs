@@ -261,3 +261,49 @@
     - {bits: 1, kind: flag, text: "RDY"}
     - {bits: 0, kind: flag, text: "TR0"}
   note: "177132 — регистр данных. В СМК разряды DS2, DS3 получают побочные функции (§17.1.3)."
+
+- id: регистры/177130-СМК
+  type: register
+  title: Слово, записываемое в 177130 контроллеров СМК / «АльтПро»
+  rows:
+  - name: СМК
+    fields:
+    - {bits: 10, kind: ram, text: "стр.\n×1"}
+    - {bits: 6, kind: ctl, text: "M11"}
+    - {bits: 5, kind: ctl, text: "M10"}
+    - {bits: 4, kind: ctl, text: "ВЭД"}
+    - {bits: 3, kind: ram, text: "стр.\n×4"}
+    - {bits: 2, kind: ram, text: "стр.\n×2"}
+    - {bits: 1, kind: const, text: "строб", size: 9.5}
+    - {bits: 0, kind: ram, text: "стр.\n×8"}
+  - name: КНГМД
+    fields:
+    - {bits: 10, kind: unused, text: "REZ"}
+    - {bits: 9, kind: unused, text: "WM"}
+    - {bits: 8, kind: unused, text: "GDR"}
+    - {bits: 7, kind: unused, text: "ST"}
+    - {bits: 6, kind: unused, text: "DIR"}
+    - {bits: 5, kind: unused, text: "HS"}
+    - {bits: 4, kind: unused, text: "MSW"}
+    - {bits: 3-0, kind: unused, text: "DS3…DS0"}
+  note: "Маска режима 0160, маска страницы 02015. Строка «КНГМД» — штатные функции тех же разрядов (§17.1.2)."
+
+- id: регистры/177346-AZ
+  type: register
+  title: Регистр управления маппером AZБК 177346
+  rows:
+  - name: "177346"
+    fields:
+    - {bits: 15, kind: ctl, text: "откл.\nокна 1", size: 9.5}
+    - {bits: 14, kind: const, text: "тип\nдораб.\nR/O", size: 9}
+    - {bits: 13, kind: ctl, text: "дораб.\nокна 1", size: 9}
+    - {bits: 12, kind: ctl, text: "1 —\nБК-0010", size: 9.5}
+    - {bits: 11, kind: ctl, text: "эмул.\n11М", size: 9.5}
+    - {bits: 10, kind: io, text: "откл.\n037 на\n177660", size: 9}
+    - {bits: 9, kind: io, text: "откл.\n037 на\n0…77777", size: 8.5}
+    - {bits: 8-6, kind: data, text: "частота ЦП\n3…6 МГц", size: 10}
+    - {bits: 5, kind: rom, text: "ПЗУ\nБейс.\n11М", size: 9}
+    - {bits: 3, kind: flag, text: "тайм.\n100", size: 9.5}
+    - {bits: 2, kind: flag, text: "50 /\n60 Гц", size: 9.5}
+    - {bits: 1-0, kind: const, text: "версия\nПЛИС", size: 9.5}
+  note: "Разряды 09 и 10 работают только при разряде 14 = 1; разряд 11 — только при разряде 12 = 1."

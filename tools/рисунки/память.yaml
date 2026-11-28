@@ -20,3 +20,24 @@
     - {from: 70000, kind: video, text: "Экран, 4 строки", size: 10.5}
     - {from: 100000, kind: rom, text: "ПЗУ — как в обычном режиме", dim: true, size_label: "32 К"}
     - {from: 177600, kind: io, text: "Системные регистры", size: 10.5, size_label: "0,125 К"}
+
+- id: память/системная-область
+  type: memmap
+  title: Системная область БК-0010-01, адреса 0…777
+  top: 1000
+  px_per_k: 600
+  min_height: 30
+  col_width: 330
+  sizes: false
+  columns:
+  - name: Ячейки 0…777
+    blocks:
+    - {from: 0, kind: sys, text: "Векторы прерываний 0…36"}
+    - {from: 40, kind: data, text: "Признаки дисплея SYSPR"}
+    - {from: 60, kind: data, text: "Клавиатура DKLAW; векторы 60 и 100"}
+    - {from: 152, kind: data, text: "Драйвер ТВ-монитора DTVMN"}
+    - {from: 226, kind: data, text: "Прочие переменные; векторы 270 и 274"}
+    - {from: 300, kind: ctl, text: "Драйвер магнитофона DMAG"}
+    - {from: 320, kind: ctl, text: "Блок параметров магнитофона"}
+    - {from: 372, kind: ram, text: "Стек"}
+  note: "EMT 14 очищает 40…277; ячейки 300…371 и стек не трогает."

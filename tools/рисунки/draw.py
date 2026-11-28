@@ -178,10 +178,9 @@ def memmap(fig):
         if a in fig.get('hide_addr', []):
             continue
         yy = y0 + ypos[a]
-        label = f'{a:06o}' if a < 0o200000 else '177777'
-        if a == top_addr:
-            yy -= 0
-        svg.text(x0 - 8, yy, label if a != top_addr else '177777', 11, 'end', mono=True, fill=GRID)
+        # верхняя граница подписывается последним адресом области
+        label = f'{a - 1:06o}' if a == top_addr else f'{a:06o}'
+        svg.text(x0 - 8, yy, label, 11, 'end', mono=True, fill=GRID)
         svg.line(x0 - 4, yy, x0, yy, GRID)
     for i, c in enumerate(cols):
         cx = x0 + i * (colw + sizew + 22)
@@ -196,13 +195,17 @@ def memmap(fig):
             svg.text(cx + colw / 2, (ya + ye) / 2, b['text'], b.get('size', 11.5),
                      fill=INK if not b.get('dim') else GRID)
             size = b.get('size_label')
-            if size is None:
+            if not fig.get('sizes', True):
+                size = ''
+            elif size is None:
                 k = (e - a) / 1024
                 size = (f'{k:g}' if k >= 1 else f'{k:g}').replace('.', ',') + ' К'
             svg.text(cx + colw + 8, (ya + ye) / 2, size, 11, 'start', fill=GRID)
     w = x0 + len(cols) * (colw + sizew + 22) - 22 + pad
     h = y0 + total + pad + 4
-    # верхняя граница пространства подписана как 177777 у нижнего края
+    if fig.get('note'):
+        svg.text(pad, h + 4, fig['note'], 11, 'start', fill=GRID, italic=True)
+        h += 22
     return svg.render(w, h, fig.get('title', fig['id']))
 
 

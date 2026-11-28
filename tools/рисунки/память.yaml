@@ -166,3 +166,26 @@
     - {from: 170000, kind: ram, text: "7"}
     - {from: 177000, kind: ram, text: "7W", size: 9}
   note: "Цифра — сегмент страницы ДОЗУ; R — только чтение, W — только запись, «x / y» — старые / новые версии; — — контроллер ничего не подключает. Число в заголовке — код режима."
+
+- id: память/резидент-ANDOS
+  type: memmap
+  title: ANDOS 3.1 в памяти БК, адреса 100000…137777
+  top: 140000
+  px_per_k: 14
+  min_height: 26
+  col_width: 330
+  sizes: false
+  columns:
+  - name: Образ ANDOS.SYS
+    blocks:
+    - {from: 100000, kind: rom, text: "Копия монитора БК-0010,\nизменённая в 13 местах", dim: true}
+    - {from: 120000, kind: sys, text: "Параметры приводов, рабочая область\nдрайвера, переменные, точки входа", size: 10.5}
+    - {from: 120334, kind: ctl, text: "Код ядра (START)"}
+    - {from: 125000, kind: data, text: "Буфер ввода-вывода IOBUFF", size: 10.5}
+    - {from: 126200, kind: data, text: "Тексты ключей KEY", size: 10.5}
+    - {from: 126342, kind: sys, text: "Стек EMT 36 (вершина 126476)", size: 10.5}
+    - {from: 126614, kind: ram, text: "Оболочка"}
+    - {from: 134770, kind: ram, text: "Файлер", size: 10.5}
+    - {from: 136074, kind: ram, text: "Эмулятор MicroDOS", size: 10.5}
+    - {from: 136466, kind: ram, text: "Драйвер принтера…", size: 10.5}
+  note: "Копия монитора работает только там, где в 100000…117777 есть ОЗУ. Оверлеи — с 140000 (БК-0010) или 60000 (БК-0011(М))."

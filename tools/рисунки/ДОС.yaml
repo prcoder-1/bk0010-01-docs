@@ -1,0 +1,53 @@
+# Форматы дисков. Смещения в подписях восьмеричные.
+- id: ДОС/запись-каталога-MicroDOS
+  type: strip
+  title: Запись каталога семейства MicroDOS, 24 байта
+  unit: 46
+  rows:
+  - name: "0"
+    segs:
+    - {w: 1, kind: ctl, text: "статус", sub: "0", size: 9.5}
+    - {w: 1, kind: ctl, text: "под-\nкат.", sub: "1", size: 9.5}
+    - {w: 14, kind: sys, text: "имя, 14 байт", sub: "2…17"}
+  - name: "20"
+    segs:
+    - {w: 2, kind: data, text: "начальный\nблок", sub: "20", size: 10}
+    - {w: 2, kind: data, text: "длина\nв блоках", sub: "22", size: 10}
+    - {w: 2, kind: ram, text: "адрес\nзагрузки", sub: "24", size: 10}
+    - {w: 2, kind: data, text: "длина\nв байтах", sub: "26", size: 10}
+  note: "Записи начинаются со смещения 500 блока 0; за последней идёт «хвостовая» запись."
+
+- id: ДОС/запись-каталога-ANDOS
+  type: strip
+  title: Запись каталога ANDOS (FAT12), 32 байта
+  unit: 46
+  rows:
+  - name: "0"
+    segs:
+    - {w: 8, kind: sys, text: "имя, 8 байт", sub: "0"}
+    - {w: 3, kind: sys, text: "расширение", sub: "10", size: 10}
+    - {w: 1, kind: ctl, text: "атри-\nбут", sub: "13", size: 9.5}
+    - {w: 4, kind: unused, text: "нули", sub: "14…17"}
+  - name: "20"
+    segs:
+    - {w: 4, kind: unused, text: "нули", sub: "20…23"}
+    - {w: 1, kind: ctl, text: "№\nподк.", sub: "24", size: 9.5}
+    - {w: 1, kind: ctl, text: "№\nрод.", sub: "25", size: 9.5}
+    - {w: 2, kind: ram, text: "адрес\nзагрузки", sub: "26", size: 10}
+    - {w: 2, kind: data, text: "дата", sub: "30"}
+    - {w: 2, kind: data, text: "первый\nкластер", sub: "32", size: 10}
+    - {w: 4, kind: data, text: "длина, 2 слова", sub: "34…37"}
+  note: "Отличия от MS-DOS: номера подкаталогов в резерве (24, 25) и адрес загрузки БК на месте времени (26)."
+
+- id: ДОС/дискета-ANDOS
+  type: strip
+  title: Раскладка дискеты ANDOS 800 Кбайт по блокам
+  unit: 60
+  rows:
+  - segs:
+    - {w: 2.2, kind: sys, text: "загрузчик\nи BPB", sub: "блок 0", size: 10.5}
+    - {w: 1.6, kind: ctl, text: "FAT 1", sub: "1–2"}
+    - {w: 1.6, kind: ctl, text: "FAT 2", sub: "3–4"}
+    - {w: 2.4, kind: io, text: "каталог,\n112 записей", sub: "5–11", size: 10.5}
+    - {w: 5, kind: ram, text: "данные: кластеры по 4 блока", sub: "12–1599"}
+  note: "Блок = сектор 512 байт; ширина условная. Кластер N начинается с блока (N+1)·4."

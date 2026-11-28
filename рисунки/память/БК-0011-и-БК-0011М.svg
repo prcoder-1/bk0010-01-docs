@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="501" viewBox="0 0 720 501" role="img">
+<title>Адресное пространство БК-0011 и БК-0011М</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="68.0" y="57.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="end" font-weight="normal" fill="#57606a">000000</text>
+<line x1="72.0" y1="54.0" x2="76.0" y2="54.0" stroke="#57606a" stroke-width="1"/>
+<text x="68.0" y="153.8" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="end" font-weight="normal" fill="#57606a">040000</text>
+<line x1="72.0" y1="150.0" x2="76.0" y2="150.0" stroke="#57606a" stroke-width="1"/>
+<text x="68.0" y="249.8" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="end" font-weight="normal" fill="#57606a">100000</text>
+<line x1="72.0" y1="246.0" x2="76.0" y2="246.0" stroke="#57606a" stroke-width="1"/>
+<text x="68.0" y="345.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="end" font-weight="normal" fill="#57606a">140000</text>
+<line x1="72.0" y1="342.0" x2="76.0" y2="342.0" stroke="#57606a" stroke-width="1"/>
+<text x="68.0" y="393.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="end" font-weight="normal" fill="#57606a">160000</text>
+<line x1="72.0" y1="390.0" x2="76.0" y2="390.0" stroke="#57606a" stroke-width="1"/>
+<text x="68.0" y="441.1" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="end" font-weight="normal" fill="#57606a">177600</text>
+<line x1="72.0" y1="437.2" x2="76.0" y2="437.2" stroke="#57606a" stroke-width="1"/>
+<text x="68.0" y="465.1" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="end" font-weight="normal" fill="#57606a">177777</text>
+<line x1="72.0" y1="461.2" x2="76.0" y2="461.2" stroke="#57606a" stroke-width="1"/>
+<text x="201.0" y="42.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">БК-0011</text>
+<rect x="76.0" y="54.0" width="250.0" height="96.0" fill="#d8f0d8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="201.0" y="98.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">Страница ОЗУ 0 —</text>
+<text x="201.0" y="113.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">постоянно</text>
+<text x="334.0" y="105.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">16 К</text>
+<rect x="76.0" y="150.0" width="250.0" height="96.0" fill="#d8f0d8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="201.0" y="194.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">Окно 1:</text>
+<text x="201.0" y="209.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">страницы ОЗУ 0…7</text>
+<text x="334.0" y="201.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">16 К</text>
+<rect x="76.0" y="246.0" width="250.0" height="96.0" fill="#d8f0d8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="201.0" y="284.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">Окно 2: ОЗУ 0…7,</text>
+<text x="201.0" y="297.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">ПЗУ 10…13 (восьм.)</text>
+<text x="201.0" y="311.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">или внешнее ПЗУ</text>
+<text x="334.0" y="297.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">16 К</text>
+<rect x="76.0" y="342.0" width="250.0" height="48.0" fill="#f6dcc8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="201.0" y="370.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">Системное ПЗУ (ДМС)</text>
+<text x="334.0" y="369.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">8 К</text>
+<rect x="76.0" y="390.0" width="250.0" height="47.2" fill="#f6dcc8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="201.0" y="410.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">ПЗУ КНГМД, МСТД</text>
+<text x="201.0" y="424.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">или сменного блока</text>
+<text x="334.0" y="417.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">7,875 К</text>
+<rect x="76.0" y="437.2" width="250.0" height="24.0" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.2"/>
+<text x="201.0" y="452.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">Регистры</text>
+<text x="334.0" y="453.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">0,125 К</text>
+<text x="527.0" y="42.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">БК-0011М</text>
+<rect x="402.0" y="54.0" width="250.0" height="96.0" fill="#d8f0d8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="527.0" y="98.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">Страница ОЗУ 0 —</text>
+<text x="527.0" y="113.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">постоянно</text>
+<text x="660.0" y="105.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">16 К</text>
+<rect x="402.0" y="150.0" width="250.0" height="96.0" fill="#d8f0d8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="527.0" y="194.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">Окно 1:</text>
+<text x="527.0" y="209.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">страницы ОЗУ 0…7</text>
+<text x="660.0" y="201.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">16 К</text>
+<rect x="402.0" y="246.0" width="250.0" height="96.0" fill="#d8f0d8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="527.0" y="291.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">Окно 2: ОЗУ 0…7</text>
+<text x="527.0" y="304.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">или ПЗУ 0…3</text>
+<text x="660.0" y="297.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">16 К</text>
+<rect x="402.0" y="342.0" width="250.0" height="48.0" fill="#f6dcc8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="527.0" y="370.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">Системное ПЗУ (БОС)</text>
+<text x="660.0" y="369.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">8 К</text>
+<rect x="402.0" y="390.0" width="250.0" height="47.2" fill="#f6dcc8" stroke="#1f2328" stroke-width="1.2"/>
+<text x="527.0" y="410.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">ПЗУ КНГМД, МСТД</text>
+<text x="527.0" y="424.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">или сменного блока</text>
+<text x="660.0" y="417.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">7,875 К</text>
+<rect x="402.0" y="437.2" width="250.0" height="24.0" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.2"/>
+<text x="527.0" y="452.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">Регистры</text>
+<text x="660.0" y="453.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">0,125 К</text>
+<text x="14.0" y="487.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a" font-style="italic">Страницы 5 и 6 — буферы экрана 0 и 1. Окна переключаются через 177716 (§15.3, §16.3).</text>
+</svg>

@@ -84,3 +84,73 @@
     - {bits: 9, kind: ctl, text: "1 —\nполный\nэкран", size: 9.5}
     - {bits: 7-0, kind: data, text: "смещение экрана в ТВ-строках (исходно 330)"}
   note: "177660: 07 сбрасывается чтением 177662. 177664: 0 в разряде 09 — режим РП; начальное значение 1330."
+
+- id: регистры/177716-БК-0011
+  type: register
+  title: Регистр 177716 БК-0011 по чтению и по записи
+  rows:
+  - name: Чтение
+    fields:
+    - {bits: 15-8, kind: const, text: "адрес начального пуска: 140000"}
+    - {bits: 7, kind: const, text: "всегда\n1"}
+    - {bits: 6, kind: flag, text: "0 —\nклавиша\nнажата", size: 9.5}
+    - {bits: 5, kind: data, text: "МГ\nвход"}
+    - {bits: 2, kind: flag, text: "была\nзапись", size: 9.5}
+  - name: Запись
+    fields:
+    - {bits: 14-12, kind: ram, text: "страница ОЗУ\nв окне 1", size: 10}
+    - {bits: 11, kind: flag, text: "1 —\nзапись\nразреш.", size: 9.5}
+    - {bits: 10-8, kind: ram, text: "страница ОЗУ\nв окне 2", size: 10}
+    - {bits: 7, kind: ctl, text: "мотор\nМГ:\n0 пуск", size: 9.5}
+    - {bits: 6, kind: data, text: "МГ и\nзвук"}
+    - {bits: 5, kind: data, text: "МГ"}
+    - {bits: 4, kind: rom, text: "ПЗУ\n13"}
+    - {bits: 3, kind: rom, text: "ПЗУ\n12"}
+    - {bits: 2, kind: video, text: "буфер\nэкрана", size: 9.5}
+    - {bits: 1, kind: rom, text: "ПЗУ\n11"}
+    - {bits: 0, kind: rom, text: "ПЗУ\n10"}
+  note: "Номера страниц ПЗУ восьмеричные (10…13 = 8…11). Кодировка номера страницы ОЗУ — как у БК-0011М (§16.3)."
+
+- id: регистры/177716-БК-0011М
+  type: register
+  title: Регистр 177716 БК-0011М — один по чтению, два по записи
+  rows:
+  - name: Чтение
+    fields:
+    - {bits: 15-8, kind: const, text: "адрес начального пуска: 140000"}
+    - {bits: 7, kind: const, text: "всегда\n1"}
+    - {bits: 6, kind: flag, text: "0 —\nклавиша\nнажата", size: 9.5}
+    - {bits: 5, kind: data, text: "МГ\nвход"}
+    - {bits: 2, kind: flag, text: "была\nзапись", size: 9.5}
+  - name: "Запись, 11 = 1"
+    fields:
+    - {bits: 14-12, kind: ram, text: "страница ОЗУ\nв окне 1", size: 10}
+    - {bits: 11, kind: flag, text: "1"}
+    - {bits: 10-8, kind: ram, text: "страница ОЗУ\nв окне 2", size: 10}
+    - {bits: 4, kind: rom, text: "ПЗУ\n3"}
+    - {bits: 3, kind: rom, text: "ПЗУ\n2"}
+    - {bits: 1, kind: rom, text: "ПЗУ\n1"}
+    - {bits: 0, kind: rom, text: "ПЗУ\n0"}
+  - name: "Запись, 11 = 0"
+    fields:
+    - {bits: 12, kind: ctl, text: "блок.\nСТОП", size: 9.5}
+    - {bits: 11, kind: flag, text: "0"}
+    - {bits: 7, kind: ctl, text: "мотор\nМГ", size: 9.5}
+    - {bits: 6-5, kind: data, text: "данные\nна МГ"}
+  note: "Номер страницы ОЗУ не двоичный: 110 — 0, 000 — 1, 010 — 2, 011 — 3, 100 — 4, 001 — 5, 111 — 6, 101 — 7. Запись только словом."
+
+- id: регистры/177662-БК-0011М
+  type: register
+  title: Регистр 177662 по записи в БК-0011М и БК-0011
+  rows:
+  - name: БК-0011М
+    fields:
+    - {bits: 15, kind: video, text: "буфер\nэкрана", size: 9.5}
+    - {bits: 14, kind: ctl, text: "таймер:\n0 вкл.", size: 9.5}
+    - {bits: 11-8, kind: data, text: "код палитры 0…15"}
+  - name: БК-0011
+    fields:
+    - {bits: 15, kind: ctl, text: "запрет\nСТОП", size: 9.5}
+    - {bits: 14, kind: ctl, text: "таймер:\n0 вкл.", size: 9.5}
+    - {bits: 11-8, kind: data, text: "код палитры 0…15"}
+  note: "По чтению тот же адрес — регистр данных клавиатуры."

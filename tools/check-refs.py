@@ -8,7 +8,9 @@
   * текст ссылки «§N.N» совпадает с якорем `#sN.N`;
   * перед каждым нумерованным заголовком стоит якорь `<a id="sN.N"></a>`;
   * нумерация разделов внутри главы непрерывна;
-  * нет «голых» ссылок §N.N — без метки источника и без якоря.
+  * нет «голых» ссылок §N.N — без метки источника и без якоря;
+  * определения ссылок-меток ведут на существующие якоря;
+  * блоки nav.py и cite.py не устарели (их --check).
 
 С ключом --fix «голые» ссылки превращаются в кликабельные, недостающие якоря
 добавляются. Код возврата 1, если остались ошибки.
@@ -177,6 +179,27 @@ def main():
                     continue
                 errors.append('%s:%d: ссылка §%s без якоря%s' % (
                     f, i + 1, m.group(1), '' if m.group(1) in home else ' и такого раздела нет'))
+
+    # определения ссылок-меток ([З]: путь#якорь)
+    for f in files:
+        for i, l, code in lines_outside_code(texts[f]):
+            m = None if code else re.match(r'^\[[^\]]+\]: ([^#\s]*)(?:#(\S+))?$', l)
+            if not m:
+                continue
+            path, frag = m.groups()
+            tgt = os.path.normpath(os.path.join(os.path.dirname(f), path)) if path else f
+            if not os.path.exists(tgt):
+                errors.append('%s:%d: нет файла %s' % (f, i + 1, path))
+            elif frag and frag not in anchors.get(tgt, ()):
+                errors.append('%s:%d: в %s нет якоря #%s' % (f, i + 1, path or f, frag))
+
+    # сгенерированные блоки не устарели
+    import subprocess
+    for tool in ('nav.py', 'cite.py'):
+        r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', tool), '--check'],
+                           capture_output=True, text=True)
+        if r.returncode:
+            errors.append('tools/%s --check: %s' % (tool, r.stdout.strip().replace('\n', '; ')))
 
     for e in errors:
         print(e)

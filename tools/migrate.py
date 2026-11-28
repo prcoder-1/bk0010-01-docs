@@ -556,8 +556,9 @@ def main():
     mg = Migration(dest)
     mg.build()
     mg.write(dest)
-    ms = os.path.expanduser('~/БК0010/docs/narod/_tools/make_sources.py')
-    rewrite_make_sources(ms, mg.MAP, ms if apply else os.path.join(dest, '_make_sources.py'))
+    ms = os.environ.get('MAKE_SOURCES', '')  # генератор источников/ из архива narod
+    if ms:
+        rewrite_make_sources(ms, mg.MAP, ms if apply else os.path.join(dest, '_make_sources.py'))
     rep = os.path.join(dest, 'tools' if apply else '.', '_отчёт-миграции.txt')
     open(rep, 'w', encoding='utf-8').write('\n'.join(mg.report) + '\n')
     print('разделов: %d, новых файлов: %d, строк отчёта: %d → %s' % (len(mg.MAP), len(mg.out), len(mg.report), rep))

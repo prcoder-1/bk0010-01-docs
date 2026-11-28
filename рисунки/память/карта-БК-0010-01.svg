@@ -33,7 +33,7 @@
 <text x="201.0" y="230.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">(видеопамять)</text>
 <text x="334.0" y="222.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">16 К</text>
 <rect x="76.0" y="267.0" width="250.0" height="48.0" fill="#f6dcc8" stroke="#1f2328" stroke-width="1.2"/>
-<text x="201.0" y="295.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">ПЗУ: монитор (МДС)</text>
+<text x="201.0" y="295.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f2328">ПЗУ: монитор (ДМС)</text>
 <text x="334.0" y="294.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a">8 К</text>
 <rect x="76.0" y="315.0" width="250.0" height="48.0" fill="#f6dcc8" stroke="#1f2328" stroke-width="1.2"/>
 <text x="201.0" y="336.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">ПЗУ: Бейсик-1</text>

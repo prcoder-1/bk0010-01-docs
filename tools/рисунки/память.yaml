@@ -8,7 +8,7 @@
     - {from: 0, kind: sys, text: "Системная область", size: 10.5}
     - {from: 1000, kind: ram, text: "ОЗУ пользователя"}
     - {from: 40000, kind: video, text: "Экранное ОЗУ\n(видеопамять)"}
-    - {from: 100000, kind: rom, text: "ПЗУ: монитор (МДС)"}
+    - {from: 100000, kind: rom, text: "ПЗУ: монитор (ДМС)"}
     - {from: 120000, kind: rom, text: "ПЗУ: Бейсик-1\n(или Фокал при МСТД)", size: 11}
     - {from: 140000, kind: rom, text: "ПЗУ: Бейсик-2\n(или резерв)", size: 11}
     - {from: 160000, kind: rom, text: "ПЗУ: Бейсик-3\n(или МСТД: тесты и МСД)", size: 11, size_label: "7,875 К"}

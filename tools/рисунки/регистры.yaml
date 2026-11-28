@@ -1,0 +1,20 @@
+# Разрядные сетки регистров. bits: «15-8» — поле, «6» — один разряд; без поля — не используется.
+- id: регистры/177716
+  type: register
+  title: Регистр 177716 по чтению и по записи
+  rows:
+  - name: Чтение
+    fields:
+    - {bits: 15-8, kind: const, text: "адрес начального пуска: старший байт 200 → 100000"}
+    - {bits: 7, kind: flag, text: "ТЛГ\nготов"}
+    - {bits: 6, kind: flag, text: "0 —\nклавиша\nнажата", size: 9.5}
+    - {bits: 5, kind: data, text: "МГ\nвход"}
+    - {bits: 4, kind: data, text: "ТЛГ\nвход"}
+    - {bits: 2, kind: flag, text: "была\nзапись", size: 9.5}
+  - name: Запись
+    fields:
+    - {bits: 7, kind: ctl, text: "мотор\nМГ:\n0 пуск", size: 9.5}
+    - {bits: 6, kind: data, text: "МГ и\nзвук"}
+    - {bits: 5, kind: data, text: "МГ /\nТЛГ\nготов", size: 9.5}
+    - {bits: 4, kind: data, text: "ТЛГ\nвыход"}
+  note: "Чтение и запись — два разных регистра по одному адресу. Исходное состояние при записи: 07 = 1, 04 = 1."

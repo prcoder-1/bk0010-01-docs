@@ -1,0 +1,22 @@
+# Карты памяти. Адреса восьмеричные; блок идёт до начала следующего.
+- id: память/карта-БК-0010-01
+  type: memmap
+  title: Адресное пространство БК-0010-01 в обычном режиме и в режиме РП
+  columns:
+  - name: Обычный режим
+    blocks:
+    - {from: 0, kind: sys, text: "Системная область", size: 10.5}
+    - {from: 1000, kind: ram, text: "ОЗУ пользователя"}
+    - {from: 40000, kind: video, text: "Экранное ОЗУ\n(видеопамять)"}
+    - {from: 100000, kind: rom, text: "ПЗУ: монитор (МДС)"}
+    - {from: 120000, kind: rom, text: "ПЗУ: Бейсик-1\n(или Фокал при МСТД)", size: 11}
+    - {from: 140000, kind: rom, text: "ПЗУ: Бейсик-2\n(или резерв)", size: 11}
+    - {from: 160000, kind: rom, text: "ПЗУ: Бейсик-3\n(или МСТД: тесты и МСД)", size: 11, size_label: "7,875 К"}
+    - {from: 177600, kind: io, text: "Системные регистры", size: 10.5, size_label: "0,125 К"}
+  - name: Режим РП (АР2 + СБР)
+    blocks:
+    - {from: 0, kind: sys, text: "Системная область", size: 10.5}
+    - {from: 1000, kind: ram, text: "ОЗУ пользователя"}
+    - {from: 70000, kind: video, text: "Экран, 4 строки", size: 10.5}
+    - {from: 100000, kind: rom, text: "ПЗУ — как в обычном режиме", dim: true, size_label: "32 К"}
+    - {from: 177600, kind: io, text: "Системные регистры", size: 10.5, size_label: "0,125 К"}

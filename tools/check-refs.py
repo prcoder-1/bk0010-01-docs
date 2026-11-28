@@ -19,7 +19,6 @@ import sys
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REGISTRY = '21-реестр-расхождений.md'  # §21.5 живёт здесь, в главе 21 — только отсылка
 HEAD = re.compile(r'^(#{1,6}) (\d+(?:\.\d+)*)\. ')
 ANCHOR = re.compile(r'^<a id="(s[\d.]+)"></a>$')
 LINK = re.compile(r'\[([^\]\[]*)\]\(([^)\s]*?)(?:#([^)\s]+))?\)')
@@ -50,17 +49,24 @@ def lines_outside_code(text):
 
 
 def collect(files, texts):
-    home, heads = {}, []
+    """Дом номера — файл, где у заголовка стоит якорь; без якоря — первый по порядку."""
+    home, heads, cand = {}, [], defaultdict(list)
     for f in files:
+        anchored = set(re.findall(r'<a id="s([\d.]+)"></a>', texts[f]))
         for i, l, code in lines_outside_code(texts[f]):
             m = None if code else HEAD.match(l)
             if not m:
                 continue
             num = m.group(2)
             heads.append((f, i, num))
-            if num not in home or f == REGISTRY:
-                home[num] = f
-    return home, heads
+            cand[num].append((f, num in anchored))
+    dups = []
+    for num, lst in cand.items():
+        anch = [f for f, a in lst if a]
+        home[num] = anch[0] if anch else lst[0][0]
+        if len(anch) > 1:
+            dups.append('раздел %s с якорем в нескольких файлах: %s' % (num, ', '.join(anch)))
+    return home, heads, dups
 
 
 def href(num, src, home):
@@ -96,8 +102,8 @@ def main():
     os.chdir(ROOT)
     files = md_files()
     texts = {f: open(f, encoding='utf-8').read() for f in files}
-    home, heads = collect(files, texts)
-    errors = []
+    home, heads, dups = collect(files, texts)
+    errors = list(dups)
 
     if fix:
         for f in files:
@@ -120,7 +126,8 @@ def main():
                 texts[f] = new
                 print('исправлен', f)
 
-        home, heads = collect(files, texts)  # номера строк сдвинулись
+        home, heads, dups = collect(files, texts)  # номера строк сдвинулись
+        errors = list(dups)
 
     anchors = {f: set(re.findall(r'<a id="([^"]+)"></a>', texts[f])) for f in files}
 

@@ -10,7 +10,7 @@
   * нумерация разделов внутри главы непрерывна;
   * нет «голых» ссылок §N.N — без метки источника и без якоря;
   * определения ссылок-меток ведут на существующие якоря;
-  * блоки nav.py, cite.py и рисунки draw.py не устарели (их --check).
+  * блоки указатели.py, nav.py, cite.py и рисунки draw.py не устарели (их --check).
 
 С ключом --fix «голые» ссылки превращаются в кликабельные, недостающие якоря
 добавляются. Код возврата 1, если остались ошибки.
@@ -195,7 +195,7 @@ def main():
 
     # сгенерированные блоки не устарели
     import subprocess
-    for tool in ('nav.py', 'cite.py', 'рисунки/draw.py'):
+    for tool in ('указатели.py', 'nav.py', 'cite.py', 'рисунки/draw.py'):
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', tool), '--check'],
                            capture_output=True, text=True)
         if r.returncode:

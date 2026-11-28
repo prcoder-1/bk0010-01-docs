@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="899" height="196" viewBox="0 0 899 196" role="img">
+<title>Регистр 177130 контроллера НГМД (1801ВП1-128)</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="859.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">00</text>
+<text x="809.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">01</text>
+<text x="759.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">02</text>
+<text x="709.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">03</text>
+<text x="659.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">04</text>
+<text x="609.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">05</text>
+<text x="559.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">06</text>
+<text x="509.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">07</text>
+<text x="459.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">08</text>
+<text x="409.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">09</text>
+<text x="359.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">10</text>
+<text x="309.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">11</text>
+<text x="259.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">12</text>
+<text x="209.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">13</text>
+<text x="159.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">14</text>
+<text x="109.8" y="26.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">15</text>
+<text x="72.8" y="69.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1f2328">Запись</text>
+<rect x="334.8" y="36.0" width="50.0" height="58.0" fill="#eceff2" stroke="#57606a" stroke-width="1"/>
+<text x="359.8" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">REZ</text>
+<rect x="384.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="409.8" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">WM</text>
+<rect x="434.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="459.8" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">GDR</text>
+<rect x="484.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="509.8" y="62.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">ST</text>
+<text x="509.8" y="75.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">шаг</text>
+<rect x="534.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="559.8" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">DIR</text>
+<rect x="584.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="609.8" y="68.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">HS</text>
+<rect x="634.8" y="36.0" width="50.0" height="58.0" fill="#fff1c2" stroke="#57606a" stroke-width="1"/>
+<text x="659.8" y="62.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1f2328">MSW</text>
+<text x="659.8" y="74.3" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1f2328">мотор</text>
+<rect x="684.8" y="36.0" width="200.0" height="58.0" fill="#d4e6fb" stroke="#57606a" stroke-width="1"/>
+<text x="784.8" y="62.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">DS3…DS0</text>
+<text x="784.8" y="75.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">выбор накопителя</text>
+<rect x="284.8" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="309.8" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="234.8" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="259.8" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="184.8" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="209.8" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="134.8" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="159.8" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="84.8" y="36.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="109.8" y="68.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<line x1="584.8" y1="36.0" x2="584.8" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="434.8" y1="36.0" x2="434.8" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="284.8" y1="36.0" x2="284.8" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="134.8" y1="36.0" x2="134.8" y2="94.0" stroke="#1f2328" stroke-width="1.6"/>
+<rect x="84.8" y="36.0" width="800.0" height="58.0" fill="none" stroke="#1f2328" stroke-width="1.6"/>
+<text x="72.8" y="137.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1f2328">Чтение</text>
+<rect x="84.8" y="104.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="109.8" y="136.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">IND</text>
+<rect x="134.8" y="104.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="159.8" y="136.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">CRC</text>
+<rect x="484.8" y="104.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="509.8" y="136.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">TR</text>
+<rect x="734.8" y="104.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="759.8" y="136.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">WPR</text>
+<rect x="784.8" y="104.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="809.8" y="136.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">RDY</text>
+<rect x="834.8" y="104.0" width="50.0" height="58.0" fill="#fde2e1" stroke="#57606a" stroke-width="1"/>
+<text x="859.8" y="136.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2328">TR0</text>
+<rect x="684.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="709.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="634.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="659.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="584.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="609.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="534.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="559.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="434.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="459.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="384.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="409.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="334.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="359.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="284.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="309.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="234.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="259.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<rect x="184.8" y="104.0" width="50.0" height="58.0" fill="#f6f8fa" stroke="#57606a" stroke-width="1"/>
+<text x="209.8" y="136.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#8c959f">—</text>
+<line x1="734.8" y1="104.0" x2="734.8" y2="162.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="584.8" y1="104.0" x2="584.8" y2="162.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="434.8" y1="104.0" x2="434.8" y2="162.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="284.8" y1="104.0" x2="284.8" y2="162.0" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="134.8" y1="104.0" x2="134.8" y2="162.0" stroke="#1f2328" stroke-width="1.6"/>
+<rect x="84.8" y="104.0" width="800.0" height="58.0" fill="none" stroke="#1f2328" stroke-width="1.6"/>
+<text x="14.0" y="181.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a" font-style="italic">177132 — регистр данных. В СМК разряды DS2, DS3 получают побочные функции (§17.1.3).</text>
+</svg>

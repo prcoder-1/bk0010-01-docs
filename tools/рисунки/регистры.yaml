@@ -154,3 +154,110 @@
     - {bits: 14, kind: ctl, text: "таймер:\n0 вкл.", size: 9.5}
     - {bits: 11-8, kind: data, text: "код палитры 0…15"}
   note: "По чтению тот же адрес — регистр данных клавиатуры."
+
+- id: регистры/177714-ввод-устройства
+  type: register
+  title: Порт 177714 по чтению — кто какие разряды занимает
+  rows:
+  - name: Джойстик заводской
+    fields:
+    - {bits: 5, kind: flag, text: "КЛ2"}
+    - {bits: 4, kind: flag, text: "КЛ1"}
+    - {bits: 3-0, kind: data, text: "направления"}
+  - name: Джойстик сторонний
+    fields:
+    - {bits: 7-4, kind: flag, text: "кнопки"}
+    - {bits: 3-0, kind: data, text: "направления"}
+  - name: Два джойстика [Аск]
+    fields:
+    - {bits: 14-12, kind: flag, text: "кнопки 2"}
+    - {bits: 11-8, kind: data, text: "направления 2"}
+    - {bits: 6-4, kind: flag, text: "кнопки 1"}
+    - {bits: 3-0, kind: data, text: "направления 1"}
+  - name: «Джойвокс»
+    fields:
+    - {bits: 15-8, kind: data, text: "второй джойстик — как 07…00 первого"}
+  - name: Мышь УВК-01
+    fields:
+    - {bits: 6, kind: flag, text: "КН2"}
+    - {bits: 5, kind: flag, text: "КН1"}
+    - {bits: 3-0, kind: data, text: "перемещение"}
+  - name: Принтер
+    fields:
+    - {bits: 8, kind: ctl, text: "гот."}
+  - name: «Менестрель»
+    fields:
+    - {bits: 15, kind: ctl, text: "READY", size: 9}
+  - name: Графопостроитель
+    fields:
+    - {bits: 7, kind: ctl, text: "READY", size: 9}
+  - name: Фотопистолет NES
+    fields:
+    - {bits: 10, kind: flag, text: "курок", size: 9.5}
+    - {bits: 9, kind: data, text: "свет", size: 9.5}
+  - name: Фотопистолет Козлова
+    fields:
+    - {bits: 0, kind: data, text: "попад.", size: 9}
+  note: "По таблице §14.8.3. Пересечения — это конфликты при одновременном подключении."
+
+- id: регистры/177714-вывод-устройства
+  type: register
+  title: Порт 177714 по записи — кто какие разряды занимает
+  rows:
+  - name: Принтер
+    fields:
+    - {bits: 8, kind: ctl, text: "строб", size: 9.5}
+    - {bits: 7-0, kind: data, text: "код символа"}
+  - name: AY-3-8910
+    fields:
+    - {bits: 7-0, kind: data, text: "словом — номер регистра, байтом — данные"}
+  - name: Covox
+    fields:
+    - {bits: 7-0, kind: data, text: "отсчёт ЦАП"}
+  - name: Стерео Covox
+    fields:
+    - {bits: 15-8, kind: data, text: "правый канал"}
+    - {bits: 7-0, kind: data, text: "левый канал"}
+  - name: «Менестрель»
+    fields:
+    - {bits: 15, kind: ctl, text: "STRB", size: 9}
+    - {bits: 12, kind: ctl, text: "WR"}
+    - {bits: 11, kind: ctl, text: "SEL2", size: 9}
+    - {bits: 10, kind: ctl, text: "SEL1", size: 9}
+    - {bits: 9-8, kind: ctl, text: "A1, A0"}
+    - {bits: 7-0, kind: data, text: "данные КР580ВИ53"}
+  - name: Мышь УВК-01
+    fields:
+    - {bits: 3, kind: ctl, text: "СБР"}
+  - name: Графопостроитель
+    fields:
+    - {bits: 7, kind: ctl, text: "TEST", size: 9}
+    - {bits: 3, kind: ctl, text: "+/−"}
+    - {bits: 2, kind: ctl, text: "X/Y"}
+    - {bits: 1, kind: ctl, text: "MOVE", size: 9}
+    - {bits: 0, kind: ctl, text: "PEN"}
+  note: "По таблице §14.8.3. Младший байт занят почти всеми — работать может одно устройство."
+
+- id: регистры/177130-КНГМД
+  type: register
+  title: Регистр 177130 контроллера НГМД (1801ВП1-128)
+  rows:
+  - name: Запись
+    fields:
+    - {bits: 10, kind: const, text: "REZ"}
+    - {bits: 9, kind: ctl, text: "WM"}
+    - {bits: 8, kind: ctl, text: "GDR"}
+    - {bits: 7, kind: ctl, text: "ST\nшаг"}
+    - {bits: 6, kind: ctl, text: "DIR"}
+    - {bits: 5, kind: ctl, text: "HS"}
+    - {bits: 4, kind: ctl, text: "MSW\nмотор", size: 9.5}
+    - {bits: 3-0, kind: data, text: "DS3…DS0\nвыбор накопителя"}
+  - name: Чтение
+    fields:
+    - {bits: 15, kind: flag, text: "IND"}
+    - {bits: 14, kind: flag, text: "CRC"}
+    - {bits: 7, kind: flag, text: "TR"}
+    - {bits: 2, kind: flag, text: "WPR"}
+    - {bits: 1, kind: flag, text: "RDY"}
+    - {bits: 0, kind: flag, text: "TR0"}
+  note: "177132 — регистр данных. В СМК разряды DS2, DS3 получают побочные функции (§17.1.3)."

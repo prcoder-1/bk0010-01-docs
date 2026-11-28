@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="602" height="92" viewBox="0 0 602 92" role="img">
+<title>Посылка по последовательному каналу</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="14.0" y="14.0" width="72.8" height="46.0" fill="#fff1c2" stroke="#1f2328" stroke-width="1.2"/>
+<text x="50.4" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">старт</text>
+<rect x="86.8" y="14.0" width="52.0" height="46.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.2"/>
+<text x="112.8" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">D0</text>
+<rect x="138.8" y="14.0" width="52.0" height="46.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.2"/>
+<text x="164.8" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">D1</text>
+<rect x="190.8" y="14.0" width="52.0" height="46.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.2"/>
+<text x="216.8" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">D2</text>
+<rect x="242.8" y="14.0" width="52.0" height="46.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.2"/>
+<text x="268.8" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">D3</text>
+<rect x="294.8" y="14.0" width="52.0" height="46.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.2"/>
+<text x="320.8" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">D4</text>
+<rect x="346.8" y="14.0" width="52.0" height="46.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.2"/>
+<text x="372.8" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">D5</text>
+<rect x="398.8" y="14.0" width="52.0" height="46.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.2"/>
+<text x="424.8" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">D6</text>
+<rect x="450.8" y="14.0" width="52.0" height="46.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.2"/>
+<text x="476.8" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">D7</text>
+<rect x="502.8" y="14.0" width="72.8" height="46.0" fill="#fff1c2" stroke="#1f2328" stroke-width="1.2"/>
+<text x="539.2" y="40.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">стоп</text>
+<text x="14.0" y="77.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a" font-style="italic">Стартовый бит, 8 бит данных начиная с младшего, стоповый бит; время идёт слева направо.</text>
+</svg>

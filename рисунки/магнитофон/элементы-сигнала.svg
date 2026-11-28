@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="138" viewBox="0 0 688 138" role="img">
+<title>Элементы сигнала записи на магнитофон</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="47.3" y1="44.0" x2="47.3" y2="18.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="47.3" y1="18.0" x2="54.3" y2="18.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="54.3" y1="18.0" x2="54.3" y2="70.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="54.3" y1="70.0" x2="61.3" y2="70.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="61.3" y1="70.0" x2="61.3" y2="44.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="47.3" y1="80.0" x2="61.3" y2="80.0" stroke="#57606a" stroke-width="1"/>
+<line x1="47.3" y1="76.0" x2="47.3" y2="84.0" stroke="#57606a" stroke-width="1"/>
+<line x1="61.3" y1="76.0" x2="61.3" y2="84.0" stroke="#57606a" stroke-width="1"/>
+<text x="54.3" y="101.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">«0», синхро</text>
+<line x1="124.6" y1="44.0" x2="124.6" y2="18.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="124.6" y1="18.0" x2="138.6" y2="18.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="138.6" y1="18.0" x2="138.6" y2="70.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="138.6" y1="70.0" x2="152.6" y2="70.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="152.6" y1="70.0" x2="152.6" y2="44.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="124.6" y1="80.0" x2="152.6" y2="80.0" stroke="#57606a" stroke-width="1"/>
+<line x1="124.6" y1="76.0" x2="124.6" y2="84.0" stroke="#57606a" stroke-width="1"/>
+<line x1="152.6" y1="76.0" x2="152.6" y2="84.0" stroke="#57606a" stroke-width="1"/>
+<text x="138.6" y="101.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">«1»</text>
+<line x1="208.1" y1="44.0" x2="208.1" y2="18.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="208.1" y1="18.0" x2="236.1" y2="18.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="236.1" y1="18.0" x2="236.1" y2="70.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="236.1" y1="70.0" x2="264.1" y2="70.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="264.1" y1="70.0" x2="264.1" y2="44.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="208.1" y1="80.0" x2="264.1" y2="80.0" stroke="#57606a" stroke-width="1"/>
+<line x1="208.1" y1="76.0" x2="208.1" y2="84.0" stroke="#57606a" stroke-width="1"/>
+<line x1="264.1" y1="76.0" x2="264.1" y2="84.0" stroke="#57606a" stroke-width="1"/>
+<text x="236.1" y="101.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">выходной маркер</text>
+<line x1="319.6" y1="44.0" x2="319.6" y2="18.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="319.6" y1="18.0" x2="375.6" y2="18.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="375.6" y1="18.0" x2="375.6" y2="70.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="375.6" y1="70.0" x2="431.6" y2="70.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="431.6" y1="70.0" x2="431.6" y2="44.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="319.6" y1="80.0" x2="431.6" y2="80.0" stroke="#57606a" stroke-width="1"/>
+<line x1="319.6" y1="76.0" x2="319.6" y2="84.0" stroke="#57606a" stroke-width="1"/>
+<line x1="431.6" y1="76.0" x2="431.6" y2="84.0" stroke="#57606a" stroke-width="1"/>
+<text x="375.6" y="101.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">входной маркер</text>
+<text x="14.0" y="123.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a" font-style="italic">Каждый элемент — два импульса разной полярности; длительности элементов относятся как 1 : 2 : 4 : 8.</text>
+</svg>

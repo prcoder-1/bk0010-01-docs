@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="662" height="194" viewBox="0 0 662 194" role="img">
+<title>Байт 223 видеопамяти в чёрно-белом и цветном режимах</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="152.0" y="28.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#57606a">разряд</text>
+<text x="187.0" y="27.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">0</text>
+<text x="233.0" y="27.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">1</text>
+<text x="279.0" y="27.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">2</text>
+<text x="325.0" y="27.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">3</text>
+<text x="371.0" y="27.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">4</text>
+<text x="417.0" y="27.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">5</text>
+<text x="463.0" y="27.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">6</text>
+<text x="509.0" y="27.9" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">7</text>
+<text x="152.0" y="58.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1f2328">байт 223</text>
+<rect x="164.0" y="38.0" width="46.0" height="32.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1"/>
+<text x="187.0" y="58.5" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2328">1</text>
+<rect x="210.0" y="38.0" width="46.0" height="32.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1"/>
+<text x="233.0" y="58.5" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2328">1</text>
+<rect x="256.0" y="38.0" width="46.0" height="32.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1"/>
+<text x="279.0" y="58.5" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2328">0</text>
+<rect x="302.0" y="38.0" width="46.0" height="32.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1"/>
+<text x="325.0" y="58.5" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2328">0</text>
+<rect x="348.0" y="38.0" width="46.0" height="32.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1"/>
+<text x="371.0" y="58.5" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2328">1</text>
+<rect x="394.0" y="38.0" width="46.0" height="32.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1"/>
+<text x="417.0" y="58.5" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2328">0</text>
+<rect x="440.0" y="38.0" width="46.0" height="32.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1"/>
+<text x="463.0" y="58.5" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2328">0</text>
+<rect x="486.0" y="38.0" width="46.0" height="32.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1"/>
+<text x="509.0" y="58.5" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2328">1</text>
+<text x="152.0" y="102.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1f2328">ч/б режим</text>
+<rect x="164.0" y="82.0" width="46.0" height="32.0" fill="#ffffff" stroke="#1f2328" stroke-width="1"/>
+<rect x="210.0" y="82.0" width="46.0" height="32.0" fill="#ffffff" stroke="#1f2328" stroke-width="1"/>
+<rect x="256.0" y="82.0" width="46.0" height="32.0" fill="#000000" stroke="#1f2328" stroke-width="1"/>
+<rect x="302.0" y="82.0" width="46.0" height="32.0" fill="#000000" stroke="#1f2328" stroke-width="1"/>
+<rect x="348.0" y="82.0" width="46.0" height="32.0" fill="#ffffff" stroke="#1f2328" stroke-width="1"/>
+<rect x="394.0" y="82.0" width="46.0" height="32.0" fill="#000000" stroke="#1f2328" stroke-width="1"/>
+<rect x="440.0" y="82.0" width="46.0" height="32.0" fill="#000000" stroke="#1f2328" stroke-width="1"/>
+<rect x="486.0" y="82.0" width="46.0" height="32.0" fill="#ffffff" stroke="#1f2328" stroke-width="1"/>
+<text x="152.0" y="146.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1f2328">цветной режим</text>
+<rect x="164.0" y="126.0" width="92.0" height="32.0" fill="#e02020" stroke="#1f2328" stroke-width="1"/>
+<rect x="256.0" y="126.0" width="92.0" height="32.0" fill="#000000" stroke="#1f2328" stroke-width="1"/>
+<rect x="348.0" y="126.0" width="92.0" height="32.0" fill="#1f4fff" stroke="#1f2328" stroke-width="1"/>
+<rect x="440.0" y="126.0" width="92.0" height="32.0" fill="#18b818" stroke="#1f2328" stroke-width="1"/>
+<text x="14.0" y="179.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a" font-style="italic">Разряды выводятся слева направо, начиная с младшего; в цвете точку дают пары 1-0, 3-2, 5-4, 7-6.</text>
+</svg>

@@ -5,7 +5,10 @@
 
 Виды (поле type):
   register — разрядная сетка регистра: строки (чтение / запись) и поля разрядов;
-  memmap   — карта памяти: несколько колонок (режимы, страницы) с общей шкалой адресов.
+  memmap   — карта памяти: несколько колонок (режимы, страницы) с общей шкалой адресов;
+  strip    — строки сегментов слева направо (кадр посылки, структура файла);
+  wave     — последовательность импульсов (элементы сигнала);
+  pixels   — байт видеопамяти и его точки в ч/б и цветном режимах.
 Фон непрозрачный светлый — рисунок читается и в тёмной теме GitHub.
 С --check ничего не пишет; код 1, если какой-либо SVG устарел.
 """
@@ -66,7 +69,8 @@ class Svg:
                 f'<text x="{x:.1f}" y="{y0 + i * lh:.1f}" font-family="{fam}" font-size="{size}" '
                 f'text-anchor="{anchor}" font-weight="{weight}" fill="{fill}"{st}>{escape(l)}</text>')
 
-    def render(self, w, h, title):
+    def render(self, w, h, title, note_w=0):
+        w = max(w, note_w)
         head = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w:.0f}" height="{h:.0f}" '
                 f'viewBox="0 0 {w:.0f} {h:.0f}" role="img">\n<title>{escape(title)}</title>\n'
                 f'<rect width="100%" height="100%" fill="{BG}"/>\n')
@@ -136,7 +140,7 @@ def register(fig):
     if fig.get('note'):
         svg.text(pad, y + 6, fig['note'], 11, 'start', fill=GRID, italic=True)
         h += 20
-    return svg.render(w, h, fig.get('title', fig['id']))
+    return svg.render(w, h, fig.get('title', fig['id']), text_w(fig.get('note', ''), 11) + 28)
 
 
 # --- memmap ---------------------------------------------------------------------
@@ -206,10 +210,102 @@ def memmap(fig):
     if fig.get('note'):
         svg.text(pad, h + 4, fig['note'], 11, 'start', fill=GRID, italic=True)
         h += 22
-    return svg.render(w, h, fig.get('title', fig['id']))
+    return svg.render(w, h, fig.get('title', fig['id']), text_w(fig.get('note', ''), 11) + 28)
 
 
-KINDS = {'register': register, 'memmap': memmap}
+# --- strip ----------------------------------------------------------------------
+
+def strip(fig):
+    unit, rh, pad = fig.get('unit', 60), fig.get('row_height', 46), 14
+    rows = fig['rows']
+    lab_w = max([text_w(r.get('name', ''), 13) for r in rows] + [0]) + (24 if any(r.get('name') for r in rows) else 0)
+    sub = any(sg.get('sub') for r in rows for sg in r['segs'])
+    w = pad * 2 + lab_w + max(sum(sg.get('w', 1) for sg in r['segs']) for r in rows) * unit
+    svg, y = Svg(), pad
+    for r in rows:
+        if r.get('name'):
+            svg.text(pad + lab_w - 12, y + rh / 2, r['name'], 13, 'end', 'bold')
+        x = pad + lab_w
+        for sg in r['segs']:
+            sw = sg.get('w', 1) * unit
+            svg.rect(x, y, sw, rh, KIND[sg.get('kind', 'data')], INK, 1.2, '4 3' if sg.get('dim') else None)
+            svg.text(x + sw / 2, y + rh / 2, sg['text'], sg.get('size', 11))
+            if sg.get('sub'):
+                svg.text(x + sw / 2, y + rh + 16, sg['sub'], 10, fill=GRID)
+            x += sw
+        y += rh + (34 if sub else 12)
+    h = y + pad - (34 if sub else 12) + (24 if sub else 0)
+    if fig.get('note'):
+        svg.text(pad, h, fig['note'], 11, 'start', fill=GRID, italic=True)
+        h += 18
+    return svg.render(w, h, fig.get('title', fig['id']), text_w(fig.get('note', ''), 11) + 28)
+
+
+# --- wave -----------------------------------------------------------------------
+
+def wave(fig):
+    unit, amp, pad, gap = fig.get('unit', 22), 26, 14, fig.get('gap', 30)
+    els = fig['elements']
+    slots = [max(e['w'] * unit, text_w(e['text'], 11) + 8) for e in els]
+    w = pad * 2 + sum(slots) + gap * (len(els) - 1)
+    mid = pad + amp + 4
+    svg, x = Svg(), pad
+    for e, sl in zip(els, slots):
+        half = e['w'] * unit / 2
+        xs = x + (sl - 2 * half) / 2
+        pts = [(xs, mid), (xs, mid - amp), (xs + half, mid - amp), (xs + half, mid + amp),
+               (xs + 2 * half, mid + amp), (xs + 2 * half, mid)]
+        for (a, b), (c, d) in zip(pts, pts[1:]):
+            svg.line(a, b, c, d, INK, 2)
+        svg.line(xs, mid + amp + 10, xs + 2 * half, mid + amp + 10, GRID, 1)
+        for xx in (xs, xs + 2 * half):
+            svg.line(xx, mid + amp + 6, xx, mid + amp + 14, GRID, 1)
+        svg.text(x + sl / 2, mid + amp + 28, e['text'], 11)
+        if e.get('sub'):
+            svg.text(x + sl / 2, mid + amp + 44, e['sub'], 10, fill=GRID)
+        x += sl + gap
+    h = mid + amp + (60 if any(e.get('sub') for e in els) else 46)
+    if fig.get('note'):
+        svg.text(pad, h + 4, fig['note'], 11, 'start', fill=GRID, italic=True)
+        h += 22
+    return svg.render(w, h, fig.get('title', fig['id']), text_w(fig.get('note', ''), 11) + 28)
+
+
+# --- pixels ---------------------------------------------------------------------
+
+COLORS = ['#000000', '#1f4fff', '#18b818', '#e02020']   # чёрный, синий, зелёный, красный
+
+
+def pixels(fig):
+    v = oct_(fig['value'])
+    cw, pad, lab_w = 46, 14, 150
+    svg = Svg()
+    x0, y = pad + lab_w, pad
+    svg.text(pad + lab_w - 12, y + 10, 'разряд', 12, 'end', fill=GRID)
+    for b in range(8):
+        svg.text(x0 + b * cw + cw / 2, y + 10, f'{b}', 11, mono=True, fill=GRID)
+    y += 24
+    svg.text(pad + lab_w - 12, y + 16, f'байт {fig["value"]}', 12, 'end', 'bold')
+    for b in range(8):
+        svg.rect(x0 + b * cw, y, cw, 32, KIND['data'], INK, 1)
+        svg.text(x0 + b * cw + cw / 2, y + 16, (v >> b) & 1, 13, mono=True)
+    y += 44
+    svg.text(pad + lab_w - 12, y + 16, 'ч/б режим', 12, 'end')
+    for b in range(8):
+        svg.rect(x0 + b * cw, y, cw, 32, '#ffffff' if (v >> b) & 1 else '#000000', INK, 1)
+    y += 44
+    svg.text(pad + lab_w - 12, y + 16, 'цветной режим', 12, 'end')
+    for i in range(4):
+        svg.rect(x0 + 2 * i * cw, y, 2 * cw, 32, COLORS[(v >> 2 * i) & 3], INK, 1)
+    y += 32
+    h = y + pad
+    if fig.get('note'):
+        svg.text(pad, y + 18, fig['note'], 11, 'start', fill=GRID, italic=True)
+        h += 22
+    return svg.render(x0 + 8 * cw + pad, h, fig.get('title', fig['id']), text_w(fig.get('note', ''), 11) + 28)
+
+
+KINDS = {'register': register, 'memmap': memmap, 'strip': strip, 'wave': wave, 'pixels': pixels}
 
 
 def main():

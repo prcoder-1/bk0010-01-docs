@@ -1,0 +1,14 @@
+- id: магистраль/цикл-ВВОД
+  type: timing
+  title: Цикл ВВОД (чтение) на системной магистрали
+  steps: 7
+  signals:
+    - name: АД
+      segs: [[1, 3, адрес (ЦП)], [4, 6, данные (ПУс)]]
+    - name: SYNC
+      levels: HHLLLLLH
+    - name: DIN
+      levels: HHHLLHHH
+    - name: RPLY
+      levels: HHHHLLHH
+  note: "Номера — шаги из текста §14.2; длительности условные, низкий уровень — сигнал активен"

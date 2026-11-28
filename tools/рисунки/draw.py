@@ -8,7 +8,10 @@
   memmap   — карта памяти: несколько колонок (режимы, страницы) с общей шкалой адресов;
   strip    — строки сегментов слева направо (кадр посылки, структура файла);
   wave     — последовательность импульсов (элементы сигнала);
-  pixels   — байт видеопамяти и его точки в ч/б и цветном режимах.
+  pixels   — байт видеопамяти и его точки в ч/б и цветном режимах;
+  timing   — временная диаграмма: порядок событий на линиях магистрали;
+  edge     — краевой разъём: ряды контактов с назначением, цвет по роли;
+  din5     — лицевая сторона разъёма DIN-5 с номерами контактов.
 Фон непрозрачный светлый — рисунок читается и в тёмной теме GitHub.
 С --check ничего не пишет; код 1, если какой-либо SVG устарел.
 """
@@ -305,7 +308,119 @@ def pixels(fig):
     return svg.render(x0 + 8 * cw + pad, h, fig.get('title', fig['id']), text_w(fig.get('note', ''), 11) + 28)
 
 
-KINDS = {'register': register, 'memmap': memmap, 'strip': strip, 'wave': wave, 'pixels': pixels}
+
+
+# --- timing ---------------------------------------------------------------------
+
+def timing(fig):
+    """Шаги 1…n — моменты событий; levels — уровень линии на отрезках между ними."""
+    n, step, row, amp = fig['steps'], fig.get('step', 64), 46, 12
+    lab = max(text_w(s['name'], 12) for s in fig['signals']) + 24
+    pad, top = 14, 34
+    w = pad * 2 + lab + step * (n + 1)
+    svg = Svg()
+    X = lambda t: pad + lab + step * t
+    for t in range(1, n + 1):
+        svg.line(X(t), top - 8, X(t), top + row * len(fig['signals']), MUTED, 1, '3,3')
+        svg.text(X(t), top - 14, str(t), 11, fill=GRID)
+    for k, s in enumerate(fig['signals']):
+        y = top + row * k + row / 2
+        svg.text(pad, y + 4, s['name'], 12, 'start', mono=True)
+        if 'levels' in s:
+            ys = [y - amp if c == 'H' else y + amp for c in s['levels']]
+            for i, yy in enumerate(ys):
+                svg.line(X(i), yy, X(i + 1), yy, INK, 2)
+                if i and ys[i - 1] != yy:
+                    svg.line(X(i), ys[i - 1], X(i), yy, INK, 2)
+        else:
+            busy = sorted(s['segs'])
+            t = 0
+            for a, b, txt in busy + [[n + 1, n + 1, '']]:
+                if a > t:
+                    svg.line(X(t), y, X(a), y, MUTED, 2)
+                if b > a:
+                    d = 5
+                    pts = [(X(a), y), (X(a) + d, y - amp), (X(b) - d, y - amp), (X(b), y),
+                           (X(b) - d, y + amp), (X(a) + d, y + amp), (X(a), y)]
+                    svg.items.append('<polygon points="%s" fill="%s" stroke="%s" stroke-width="1.5"/>' % (
+                        ' '.join(f'{px:.1f},{py:.1f}' for px, py in pts), KIND['data'], INK))
+                    svg.text((X(a) + X(b)) / 2, y + 4, txt, 11)
+                t = b
+    h = top + row * len(fig['signals']) + 10
+    if fig.get('note'):
+        svg.text(pad, h + 6, fig['note'], 11, 'start', fill=GRID, italic=True)
+        h += 24
+    return svg.render(w, h, fig.get('title', fig['id']), text_w(fig.get('note', ''), 11) + 28)
+
+
+# --- edge -----------------------------------------------------------------------
+
+def edge(fig):
+    """pins: «роль:текст», «/» — перенос строки; пустая строка — контакт свободен."""
+    cw, ch, pad, lab = fig.get('cell', 36), 38, 14, 28
+    n = max(len(r['pins']) for r in fig['rows'])
+    top = pad + 18
+    w = pad * 2 + lab + cw * n
+    svg = Svg()
+    for i in range(n):
+        svg.text(pad + lab + cw * i + cw / 2, top - 6, str(i + 1), 10, fill=GRID)
+    for k, r in enumerate(fig['rows']):
+        y = top + ch * k
+        svg.text(pad + lab / 2, y + ch / 2 + 5, r['name'], 13, weight='bold')
+        for i, p in enumerate(r['pins']):
+            kind, _, txt = p.partition(':') if p else ('unused', '', '')
+            x = pad + lab + cw * i
+            svg.rect(x, y, cw, ch, KIND[kind])
+            ls = txt.split('/')
+            for j, t in enumerate(ls):
+                size = 10 if text_w(t, 10) <= cw - 8 else 8
+                svg.text(x + cw / 2, y + ch / 2 + 4 + (j - (len(ls) - 1) / 2) * 12, t, size)
+    y = top + ch * len(fig['rows']) + 14
+    x = pad + lab
+    for kind, txt in fig.get('legend', []):
+        tw = text_w(txt, 11) + 30
+        if x + tw > w - pad:
+            x, y = pad + lab, y + 20
+        svg.rect(x, y, 14, 14, KIND[kind])
+        svg.text(x + 20, y + 11, txt, 11, 'start')
+        x += tw + 12
+    h = y + 24
+    if fig.get('note'):
+        svg.text(pad, h + 6, fig['note'], 11, 'start', fill=GRID, italic=True)
+        h += 24
+    return svg.render(w, h, fig.get('title', fig['id']), text_w(fig.get('note', ''), 11) + 28)
+
+
+# --- din5 -----------------------------------------------------------------------
+
+def din5(fig):
+    """order — номера контактов слева направо по дуге; средний — верхний."""
+    import math
+    R, r, pad = 64, 12, 20
+    views = fig['views']
+    cell = 2 * R + 60
+    w, h = pad * 2 + cell * len(views), pad + 2 * R + 70
+    svg = Svg()
+    for k, v in enumerate(views):
+        cx, cy = pad + cell * k + cell / 2, pad + R + 4
+        svg.items.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R}" fill="{KIND["unused"]}" '
+                         f'stroke="{INK}" stroke-width="2"/>')
+        for j, num in enumerate(v['order']):
+            a = math.radians(180 - 45 * j)
+            px, py = cx + 0.62 * R * math.cos(a), cy - 0.62 * R * math.sin(a) + 12
+            fill = KIND[v.get('kinds', {}).get(num, 'io')]
+            svg.items.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="{r}" fill="{fill}" '
+                             f'stroke="{INK}" stroke-width="1.5"/>')
+            svg.text(px, py + 5, str(num), 13, weight='bold')
+        svg.text(cx, cy + R + 28, v['name'], 12)
+    if fig.get('note'):
+        svg.text(pad, h + 2, fig['note'], 11, 'start', fill=GRID, italic=True)
+        h += 22
+    return svg.render(w, h, fig.get('title', fig['id']), text_w(fig.get('note', ''), 11) + 28)
+
+
+KINDS = {'register': register, 'memmap': memmap, 'strip': strip, 'wave': wave, 'pixels': pixels, 'timing': timing,
+         'edge': edge, 'din5': din5}
 
 
 def main():

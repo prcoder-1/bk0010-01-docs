@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="240" viewBox="0 0 416 240" role="img">
+<title>Нумерация контактов DIN-5 (СГ-5), вид с внешней стороны</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="114.0" cy="88.0" r="64" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<circle cx="74.3" cy="100.0" r="12" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="74.3" y="109.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">3</text>
+<circle cx="85.9" cy="71.9" r="12" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="85.9" y="81.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">5</text>
+<circle cx="114.0" cy="60.3" r="12" fill="#eceff2" stroke="#1f2328" stroke-width="1.5"/>
+<text x="114.0" y="69.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">2</text>
+<circle cx="142.1" cy="71.9" r="12" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="142.1" y="81.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">4</text>
+<circle cx="153.7" cy="100.0" r="12" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="153.7" y="109.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">1</text>
+<text x="114.0" y="184.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2328">вилка (male)</text>
+<circle cx="302.0" cy="88.0" r="64" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<circle cx="262.3" cy="100.0" r="12" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="262.3" y="109.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">1</text>
+<circle cx="273.9" cy="71.9" r="12" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="273.9" y="81.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">4</text>
+<circle cx="302.0" cy="60.3" r="12" fill="#eceff2" stroke="#1f2328" stroke-width="1.5"/>
+<text x="302.0" y="69.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">2</text>
+<circle cx="330.1" cy="71.9" r="12" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="330.1" y="81.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">5</text>
+<circle cx="341.7" cy="100.0" r="12" fill="#e8dcf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="341.7" y="109.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2328">3</text>
+<text x="302.0" y="184.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2328">розетка (female)</text>
+<text x="20.0" y="223.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a" font-style="italic">Контакт 2 (общий) — всегда верхний средний</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="593" height="252" viewBox="0 0 593 252" role="img">
+<title>Цикл ВВОД (чтение) на системной магистрали</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="130.8" y1="26.0" x2="130.8" y2="218.0" stroke="#8c959f" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="130.8" y="23.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">1</text>
+<line x1="194.8" y1="26.0" x2="194.8" y2="218.0" stroke="#8c959f" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="194.8" y="23.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">2</text>
+<line x1="258.8" y1="26.0" x2="258.8" y2="218.0" stroke="#8c959f" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="258.8" y="23.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">3</text>
+<line x1="322.8" y1="26.0" x2="322.8" y2="218.0" stroke="#8c959f" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="322.8" y="23.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">4</text>
+<line x1="386.8" y1="26.0" x2="386.8" y2="218.0" stroke="#8c959f" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="386.8" y="23.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">5</text>
+<line x1="450.8" y1="26.0" x2="450.8" y2="218.0" stroke="#8c959f" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="450.8" y="23.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">6</text>
+<line x1="514.8" y1="26.0" x2="514.8" y2="218.0" stroke="#8c959f" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="514.8" y="23.9" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#57606a">7</text>
+<text x="14.0" y="65.2" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="12" text-anchor="start" font-weight="normal" fill="#1f2328">АД</text>
+<line x1="66.8" y1="57.0" x2="130.8" y2="57.0" stroke="#8c959f" stroke-width="2"/>
+<polygon points="130.8,57.0 135.8,45.0 253.8,45.0 258.8,57.0 253.8,69.0 135.8,69.0 130.8,57.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.5"/>
+<text x="194.8" y="64.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">адрес (ЦП)</text>
+<line x1="258.8" y1="57.0" x2="322.8" y2="57.0" stroke="#8c959f" stroke-width="2"/>
+<polygon points="322.8,57.0 327.8,45.0 445.8,45.0 450.8,57.0 445.8,69.0 327.8,69.0 322.8,57.0" fill="#d4e6fb" stroke="#1f2328" stroke-width="1.5"/>
+<text x="386.8" y="64.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1f2328">данные (ПУс)</text>
+<line x1="450.8" y1="57.0" x2="578.8" y2="57.0" stroke="#8c959f" stroke-width="2"/>
+<text x="14.0" y="111.2" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="12" text-anchor="start" font-weight="normal" fill="#1f2328">SYNC</text>
+<line x1="66.8" y1="91.0" x2="130.8" y2="91.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="130.8" y1="91.0" x2="194.8" y2="91.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="194.8" y1="115.0" x2="258.8" y2="115.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="194.8" y1="91.0" x2="194.8" y2="115.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="258.8" y1="115.0" x2="322.8" y2="115.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="322.8" y1="115.0" x2="386.8" y2="115.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="386.8" y1="115.0" x2="450.8" y2="115.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="450.8" y1="115.0" x2="514.8" y2="115.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="514.8" y1="91.0" x2="578.8" y2="91.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="514.8" y1="115.0" x2="514.8" y2="91.0" stroke="#1f2328" stroke-width="2"/>
+<text x="14.0" y="157.2" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="12" text-anchor="start" font-weight="normal" fill="#1f2328">DIN</text>
+<line x1="66.8" y1="137.0" x2="130.8" y2="137.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="130.8" y1="137.0" x2="194.8" y2="137.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="194.8" y1="137.0" x2="258.8" y2="137.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="258.8" y1="161.0" x2="322.8" y2="161.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="258.8" y1="137.0" x2="258.8" y2="161.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="322.8" y1="161.0" x2="386.8" y2="161.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="386.8" y1="137.0" x2="450.8" y2="137.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="386.8" y1="161.0" x2="386.8" y2="137.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="450.8" y1="137.0" x2="514.8" y2="137.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="514.8" y1="137.0" x2="578.8" y2="137.0" stroke="#1f2328" stroke-width="2"/>
+<text x="14.0" y="203.2" font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="12" text-anchor="start" font-weight="normal" fill="#1f2328">RPLY</text>
+<line x1="66.8" y1="183.0" x2="130.8" y2="183.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="130.8" y1="183.0" x2="194.8" y2="183.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="194.8" y1="183.0" x2="258.8" y2="183.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="258.8" y1="183.0" x2="322.8" y2="183.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="322.8" y1="207.0" x2="386.8" y2="207.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="322.8" y1="183.0" x2="322.8" y2="207.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="386.8" y1="207.0" x2="450.8" y2="207.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="450.8" y1="183.0" x2="514.8" y2="183.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="450.8" y1="207.0" x2="450.8" y2="183.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="514.8" y1="183.0" x2="578.8" y2="183.0" stroke="#1f2328" stroke-width="2"/>
+<text x="14.0" y="237.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#57606a" font-style="italic">Номера — шаги из текста §14.2; длительности условные, низкий уровень — сигнал активен</text>
+</svg>

@@ -41,3 +41,23 @@
     - {from: 320, kind: ctl, text: "Блок параметров магнитофона"}
     - {from: 372, kind: ram, text: "Стек"}
   note: "EMT 14 очищает 40…277; ячейки 300…371 и стек не трогает."
+
+- id: память/рабочая-область-Бейсика
+  type: memmap
+  title: Рабочая область Бейсика БК-0010-01, адреса 2000…3051
+  top: 3052
+  px_per_k: 640
+  min_height: 30
+  col_width: 340
+  sizes: false
+  columns:
+  - name: Ячейки 2000…3051
+    blocks:
+    - {from: 2000, kind: data, text: "Указатели областей, флаги, RND"}
+    - {from: 2100, kind: sys, text: "USRTAB: адреса USR0…USR9"}
+    - {from: 2124, kind: data, text: "Рабочие ячейки"}
+    - {from: 2140, kind: ctl, text: "Тексты функциональных клавиш"}
+    - {from: 2412, kind: data, text: "DRAW, драйвер, файл, INKEY$"}
+    - {from: 2422, kind: ram, text: "Буфер вводимой строки, 256д байт"}
+    - {from: 3022, kind: ram, text: "Буфер вывода, 24д байта"}
+  note: "С 3052 начинается текст программы; ниже 2000 лежит стек Бейсика."
